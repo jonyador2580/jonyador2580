@@ -56,3 +56,15 @@ Norway brings the fjords and the longships. Sweden brings the builders and the t
 
 
 If you are from Norway, Sweden or Denmark, this village is your home too. And if you are from anywhere else, the gate is open just the same. Come and see it at https://vikingia.online and join our Telegram village here https://t.me/+kLPHWx3yqu44ZWJk
+
+
+## A Village Open to Everyone
+
+
+Vikingia belongs to everyone who walks through the gate. It does not matter where you come from or what you know. What matters is that you bring a willing heart and a helping hand.
+
+
+Some villagers build. Some write. Some welcome the new arrivals and show them where the fire is. Every small act of kindness makes the village stronger, and every new friend makes the village warmer.
+
+
+The gate stays open. Come and build with us, and let us build a village that feels like home to everyone.
