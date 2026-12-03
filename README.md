@@ -56,3 +56,9 @@ One grey morning the watchers on the shore saw a sail on the horizon. The longsh
 That evening the hall was full, and the stories went around the fire until late. New friends sat beside old friends, and nobody felt like a stranger.
 
 That is the heart of Vikingia. Every arrival makes the village bigger, and every new voice makes the story richer. Come and see the village at https://vikingia.online and join our Telegram village here https://t.me/+smWBSoqzhX5lZmY8
+
+## The Feast of Friends
+
+One evening the village laid a long table in the square and every villager brought something to share. Bread from the bakers, fish from the harbour, stories from the travellers, songs from the children. Nobody counted who brought most. The table was full because everyone gave a little.
+
+That is how a village grows strong. Not by one great gift, but by many small ones shared openly. Come and see the village at https://vikingia.online and join our Telegram village here https://t.me/+smWBSoqzhX5lZmY8
