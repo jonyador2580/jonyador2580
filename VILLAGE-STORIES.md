@@ -17,3 +17,13 @@ A newcomer arrived with frozen hands and a tired smile, and before the night was
 That is what the winter fire is for. It keeps the village warm, and it keeps the door open for everyone who finds their way here.
 
 Come and see the village at https://vikingia.online and join our Telegram village here https://t.me/+smWBSoqzhX5lZmY8
+
+# The Shared Table
+
+On the longest evening of the year, the villagers of Vikingia carried their tables into the square and joined them into one long table that stretched from the hall to the gate. Each family brought a dish, each traveller brought a story, and the children ran between the benches with lanterns.
+
+An old trader who had sailed many seas stood up and said something the village never forgot. He said a table grows longer every time a stranger sits down at it, and a village grows stronger every time a new friend is welcomed.
+
+That night the table stayed full until late, and nobody wanted to leave. That is the spirit of Vikingia. There is always room for one more at the table.
+
+Come and see the village at https://vikingia.online and join our Telegram village here https://t.me/+smWBSoqzhX5lZmY8
